@@ -1,0 +1,301 @@
+/* Customizar o corpo do código da pagina inicial*/
+body {
+    background-color: rgb(60, 37, 97);
+    font-family: 'Comfortaa';
+    font-weight: normal;
+    margin: 0;
+    color: white;
+    
+}
+
+h1{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+p{
+    color: rgb(173, 68, 194);
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    font-size: 35px;
+    padding-left: 60px;
+}
+
+.hero {
+    position: relative;
+    overflow: hidden;
+}
+ 
+
+/*Estilizar o final das páginas*/
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: rgb(45, 28, 73);
+    margin-top: 200px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+footer a {
+    color: rgb(173, 68, 194);
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+body {
+    background-color: rgb(60, 37, 97);
+    font-family: 'Comfortaa';
+    font-weight: normal;
+    margin: 0;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/*animação*/
+
+.blob {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgb(173, 68, 194);
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.5;
+    top: 20%;
+    right: 10%;
+    z-index: 0;
+}
+
+.hero h1, .hero p {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes float {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+    25% {
+        transform: translate(150px, -100px) scale(1.2);
+    }
+    50% {
+        transform: translate(-100px, 80px) scale(0.9);
+    }
+    75% {
+        transform: translate(80px, 120px) scale(1.1);
+    }
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+}
+
+.blob {
+    animation: float 8s ease-in-out infinite;
+}
+
+/* Customizar a barra de navegação */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    padding: 20px;
+
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(138, 107, 197);
+    transition: 0.3s;
+    font-size: 25px;
+    font-family: Comfortaa;
+}
+
+nav a:hover{
+    color: rgb(173, 68, 194);
+    cursor: pointer;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+ /* Customizar os links github e linkedin */
+
+.socialmedia-links {
+    display: flex;
+    gap: 10px;
+}
+
+.socialmedia-links a {
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.socialmedia-links a:hover {
+    color: rgb(173, 68, 194);
+}
+
+/*Customizar a página Sobre*/
+
+.about {
+  display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    height: 80vh;
+    padding: 0 60px;
+
+}
+
+.about-text {
+    background-color: rgb(80, 50, 120);
+    padding: 30px;
+    border-radius: 30px;
+    max-width: 600px;
+    font-size: 20px;
+}
+
+.about-text h2{
+    color: rgb(234, 131, 255);
+}
+
+.about-text p{
+    color: white;
+}
+
+.about-photo img {
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: top;
+   
+}
+
+/*Customizar a página*/
+
+.projects {
+    display: flex;
+    flex-wrap: wrap; /*Não quebrar os elementos*/
+    gap: 20px;
+    height: 40vh;
+    justify-content: center;
+    padding: 60px;
+}
+
+.project-card {
+    background-color: rgb(80, 50, 120);
+    padding: 30px;
+    border-radius: 20px;
+    width: 300px;
+    border: 2px solid rgb(103, 35, 167);
+}
+
+.project-card p{
+    color: rgb(198, 124, 241);
+    font-size: 20px;
+}
+
+.project-card h3{
+    font-size: 25px;
+}
+
+.btn-github {
+    display: inline-block; /* <a> é um elemento que não aceita o padding r widht então esse comando faz inline-disabled se comportar como botão, manendo o padding. */
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: rgb(173, 68, 194);
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+.btn-github:hover {
+    background-color: rgb(86, 72, 112);
+}
+
+.btn-disabled {
+    background-color: rgb(120, 120, 120);
+    cursor: not-allowed;
+}
+
+.btn-disabled:hover {
+    background-color: rgb(120, 120, 120);
+}
+
+/*Customizar os elementos da page tecnologias*/
+
+.tech-item {
+    width: 160px;
+    height: 160px;
+    perspective: 1000px; /*ativa o efeito 3d, profundidade*/
+    justify-content: center;
+    border-radius: 15px;
+    background-color: rgb(142, 111, 184);
+    align-items: center;
+    justify-content: center;
+}
+
+.tech-item p{
+    color: white;
+    text-align: center;
+    font-size: 30px;
+}
+ 
+/*Fazer o elemento girar*/
+.tech-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+}
+
+/*colocar elementos lado a lado*/
+
+.tech-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    min-height: 40vh;
+    padding: 60px;
+}
+
+.tech-item:hover .tech-inner { /*ou seja, quando o mouse estiver sobre o .tech-item, gire o .tech-inner que está dentro dele.*/
+    transform: rotateY(180deg);
+}
+
+.tech-front, .tech-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background-color: rgb(80, 50, 120);
+}
+
+.tech-back {
+    transform: rotateY(180deg);
+}
